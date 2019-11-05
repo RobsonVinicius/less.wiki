@@ -1,7 +1,12 @@
 ## less wiki
 
 ### Compilar: 
-`lessc input.less output.css`
+```
+
+lessc input.less output.css
+
+```
+
 
 
 ***
