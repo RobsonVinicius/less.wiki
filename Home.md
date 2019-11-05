@@ -27,10 +27,14 @@ lessc input.less output.css
 
 ### Funções de cor 
 fade:
-`.header {`
-  `background: fade(@cor-padrao, 80); border-top: 5px solid @cor-padrao;`
-`}`
+```
 
+.header {
+  background: fade(@cor-padrao, 80); 
+  border-top: 5px solid @cor-padrao;
+}
+
+```
 lightnen:
 `.destaque button:hover {`
   `background: lighten(@cor-padrao, 10)`
