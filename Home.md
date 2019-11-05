@@ -36,9 +36,13 @@ fade:
 
 ```
 lightnen:
-`.destaque button:hover {`
-  `background: lighten(@cor-padrao, 10)`
-`}`
+```
+
+.destaque button:hover {
+  background: lighten(@cor-padrao, 10)
+}
+
+```
 
 [http://lesscss.org/functions/#color-channel](http://lesscss.org/functions/#color-channel)
 
